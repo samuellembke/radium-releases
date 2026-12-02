@@ -1,0 +1,64 @@
+name: Bug report
+description: Something in Radium doesn't work the way it should.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. In Radium, **Help › Report a Bug…** opens this form with your versions already filled in.
+
+        Please don't include passwords, personal data or private URLs. Everything here is public.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+      placeholder: When I drag a tab into a folder, it jumps back to Today instead of staying in the folder.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: If you can make it happen again, how?
+      placeholder: |
+        1. Open two tabs in Today
+        2. Drag one onto the "Engineering" folder
+        3. …
+  - type: dropdown
+    id: how-often
+    attributes:
+      label: How often does it happen?
+      options:
+        - Every time
+        - Sometimes
+        - It happened once
+    validations:
+      required: true
+  - type: input
+    id: radium-version
+    attributes:
+      label: Radium version
+      description: Radium › About Radium
+      placeholder: 0.9.7 (220)
+    validations:
+      required: true
+  - type: input
+    id: macos-version
+    attributes:
+      label: macOS version
+      description: Apple menu › About This Mac
+      placeholder: "26.1"
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Website (if it's about one site)
+      placeholder: example.com
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or a screen recording
+      description: Drag images or a video in here. They help a lot.

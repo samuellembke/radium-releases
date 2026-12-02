@@ -1,0 +1,39 @@
+name: Feature request
+description: An idea for something Radium should do, or do differently.
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea. Before you post, have a quick look at the open issues and [Discussions](https://github.com/samuellembke/radium-releases/discussions): if someone suggested it already, a 👍 on theirs helps more than a new one.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The situation or problem, in your own words. This matters more than the solution.
+      placeholder: I keep a few tabs open for a project and want to put them away without losing them.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+      description: How you'd like Radium to handle it.
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you do it today?
+      description: A workaround, another app or browser, or not at all.
+  - type: input
+    id: radium-version
+    attributes:
+      label: Radium version
+      placeholder: 0.9.7 (220)
+  - type: input
+    id: macos-version
+    attributes:
+      label: macOS version
+      placeholder: "26.1"

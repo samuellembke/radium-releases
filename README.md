@@ -36,6 +36,7 @@ This repository hosts Radium's signed release builds and release notes. It conta
 - [For builders](#for-builders)
 - [And the small things](#and-the-small-things)
 - [Install](#install)
+- [Feedback](#feedback)
 - [FAQ](#faq)
 
 ## Tabs that tidy themselves
@@ -174,6 +175,14 @@ Shortcuts are defaults. You can change any of them in Settings.
 3. After that, Radium updates itself.
 
 Release notes for every version are on the [releases page](https://github.com/samuellembke/radium-releases/releases) and in Radium under **Help › What's New**.
+
+## Feedback
+
+- **Found a bug?** In Radium, choose **Help › Report a Bug…**, or [open a bug report](https://github.com/samuellembke/radium-releases/issues/new?template=bug_report.yml). The form in Radium fills in your Radium and macOS versions for you.
+- **Have an idea?** Choose **Help › Suggest a Feature…**, or [suggest a feature](https://github.com/samuellembke/radium-releases/issues/new?template=feature_request.yml).
+- **Questions, or want to show how you use Radium?** Head to [Discussions](https://github.com/samuellembke/radium-releases/discussions).
+
+Radium never sends anything on its own. These links open a form on GitHub, and you decide whether to submit it.
 
 ## FAQ
 
